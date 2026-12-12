@@ -1,0 +1,7 @@
+# Ablation for the reviewers (Reviewer 1, second bullet; Reviewer 3, point 2): the submitted
+# LightGBM run (mctx_c10_a) without the interpolation of repeated radar frames. Repeated
+# frames stay in the signal as they were recorded; everything else is unchanged. Seeds 0-2.
+extends: mctx_c10_a.yaml
+exp_name: abl_nofill_mctx_c10_a
+features:
+  fill_repeats: false

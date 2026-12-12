@@ -1,0 +1,12 @@
+# Repeat-rate-only detector for the reviewers (Reviewer 1, second bullet; Reviewer 3, point 2):
+# measures how strong the corpus-dependent repeated-frame cue is. The organisers' aligner filled
+# dropped radar frames by copying, at a rate that depends on the source corpus (repeat rate:
+# ADL 27 %, falls 24 %). Features: only the share of repeated frames and the longest repeat run
+# per radar, plus the radar mean, in 2/4/8/16 s windows; LightGBM and post-processing as in the
+# submitted run (mctx_c10_a). Not a candidate model: a recording-artefact reference. Seeds 0-2.
+extends: mctx_c10_a.yaml
+exp_name: abl_repeat_only_a
+features:
+  windows_s: []
+  motion_context_s: []
+  repeat_windows_s: [2.0, 4.0, 8.0, 16.0]

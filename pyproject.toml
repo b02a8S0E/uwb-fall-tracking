@@ -1,0 +1,50 @@
+[project]
+name = "uwbfall"
+version = "0.1.0"
+description = "ABC 2027 UWB fall detection challenge: submitted pipeline"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "h5py>=3.16.0",
+    "lightgbm>=4.7.0",
+    "lightning>=2.6.6",
+    "numpy>=2.4.6",
+    "pyyaml>=6.0.3",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.17.1",
+    "torch>=2.14.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "matplotlib>=3.11.2",
+    "mypy>=2.4.0",
+    "pytest>=9.1.1",
+    "ruff>=0.17.0",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
+mypy_path = "src"
+# data/ holds the official challenge package (read-only, not our code).
+exclude = ["^data/"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[[tool.mypy.overrides]]
+# Third-party packages without type information.
+module = ["h5py", "h5py.*", "scipy", "scipy.*", "yaml", "sklearn", "sklearn.*"]
+ignore_missing_imports = true

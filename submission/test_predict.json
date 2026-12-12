@@ -1,0 +1,50 @@
+{
+  "run": "ens_all6_c10_a_s0",
+  "members": [
+    {
+      "run_dir": "lstm_mctx_c10_a_s0",
+      "weight": 0.16666666666666666
+    },
+    {
+      "run_dir": "lstm_mctx_c10_a_s1",
+      "weight": 0.16666666666666666
+    },
+    {
+      "run_dir": "lstm_mctx_c10_a_s2",
+      "weight": 0.16666666666666666
+    },
+    {
+      "run_dir": "mctx_c10_a_s0",
+      "weight": 0.16666666666666666
+    },
+    {
+      "run_dir": "mctx_c10_a_s1",
+      "weight": 0.16666666666666666
+    },
+    {
+      "run_dir": "mctx_c10_a_s2",
+      "weight": 0.16666666666666666
+    }
+  ],
+  "split": "test",
+  "git_commit": "1db2f2d2cac0eaf55452cb1f8e9a379672d3518c",
+  "created": "2026-11-02T10:17:10+00:00",
+  "params": {
+    "smooth_s": 0.8,
+    "t_high": 0.6,
+    "t_low": 0.6,
+    "min_duration_s": 1.0,
+    "merge_gap_s": 0.6,
+    "peak_ratio": 0.0,
+    "start_offset_s": 0.0,
+    "end_offset_s": 0.0
+  },
+  "predictions_per_stream": {
+    "test_00": 23,
+    "test_01": 16,
+    "test_02": 29,
+    "test_03": 22,
+    "test_04": 9
+  },
+  "validated_rows": 99
+}

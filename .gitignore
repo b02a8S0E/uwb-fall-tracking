@@ -1,0 +1,18 @@
+# Data (challenge package is CC BY-NC and must not be shared)
+data/
+results/
+lightning_logs/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Notebooks / OS
+.ipynb_checkpoints/
+.DS_Store

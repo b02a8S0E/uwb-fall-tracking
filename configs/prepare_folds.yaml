@@ -1,0 +1,8 @@
+# Leave-subjects-out CV folds built from the training segments.
+# Each fold holds out one fall-corpus subject and one ADL-corpus subject.
+raw_root: data/raw
+out_dir: data/processed/folds
+seed: 2027              # stream planning (margins, ADL chunks, shuffling)
+pairing_seed: 0         # which ADL subject is paired with which fall subject
+density_per_hour: 57.1864   # official target (data/raw/configs/streams.yaml)
+split_rule: train       # official per-split settings used by the planner

@@ -1,0 +1,8 @@
+# Ablation for the reviewers (Reviewer 1, second bullet; Reviewer 3, point 2): the submitted
+# LightGBM run (mctx_c10_a) without the motion-context features (median and 75th percentile of
+# the frame change in the 2/4/8 s before vs from each centre). Everything else, including the
+# 10 s background, is unchanged. Seeds 0-2.
+extends: mctx_c10_a.yaml
+exp_name: abl_nomctx_c10_a
+features:
+  motion_context_s: []

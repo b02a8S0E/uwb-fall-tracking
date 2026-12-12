@@ -1,0 +1,15 @@
+# Ablation for the reviewers (Reviewer 1, second bullet; Reviewer 3, point 2): the submitted
+# six-curve ensemble (ens_all6_c10_a), built the same way from both members without the
+# interpolation of repeated radar frames (LSTM seeds 0-2 half the weight, LightGBM seeds 0-2 half).
+exp_name: ens_abl_nofill_c10_a
+members:
+  - {run: abl_nofill_lstm_mctx_c10_a, seeds: [0, 1, 2], weight: 0.5}
+  - {run: abl_nofill_mctx_c10_a, seeds: [0, 1, 2], weight: 0.5}
+seed: 0
+results_root: results
+postprocess_grid:          # same grid as ens_all6_c10_a and both members (baseline_a)
+  smooth_s: [0.0, 0.4, 0.8]
+  t_high: [0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+  low_ratio: [0.5, 0.75, 1.0]
+  min_duration_s: [0.2, 0.6, 1.0]
+  merge_gap_s: [0.0, 0.6]

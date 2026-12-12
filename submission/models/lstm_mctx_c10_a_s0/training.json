@@ -1,0 +1,158 @@
+{
+  "fold_0": {
+    "fit_streams": [
+      "fold0-train_00",
+      "fold0-train_01",
+      "fold0-train_02",
+      "fold0-train_03",
+      "fold0-train_04",
+      "fold0-train_05",
+      "fold0-train_06",
+      "fold0-train_07",
+      "fold0-train_08"
+    ],
+    "stop_streams": [
+      "fold0-train_09",
+      "fold0-train_10"
+    ],
+    "pos_weight": 34.001325673884224,
+    "best_checkpoint": "best-epoch=10.ckpt",
+    "best_val_ap": 0.7173506021499634,
+    "epochs_run": 19,
+    "stopped_early": true
+  },
+  "fold_1": {
+    "fit_streams": [
+      "fold1-train_00",
+      "fold1-train_01",
+      "fold1-train_02",
+      "fold1-train_03",
+      "fold1-train_04",
+      "fold1-train_05",
+      "fold1-train_06",
+      "fold1-train_07",
+      "fold1-train_08"
+    ],
+    "stop_streams": [
+      "fold1-train_09",
+      "fold1-train_10"
+    ],
+    "pos_weight": 32.70530785562633,
+    "best_checkpoint": "best-epoch=11.ckpt",
+    "best_val_ap": 0.7636734247207642,
+    "epochs_run": 20,
+    "stopped_early": true
+  },
+  "fold_2": {
+    "fit_streams": [
+      "fold2-train_00",
+      "fold2-train_01",
+      "fold2-train_02",
+      "fold2-train_03",
+      "fold2-train_04",
+      "fold2-train_05",
+      "fold2-train_06",
+      "fold2-train_07",
+      "fold2-train_08"
+    ],
+    "stop_streams": [
+      "fold2-train_09",
+      "fold2-train_10"
+    ],
+    "pos_weight": 34.835363103292735,
+    "best_checkpoint": "best-epoch=37.ckpt",
+    "best_val_ap": 0.7456045150756836,
+    "epochs_run": 46,
+    "stopped_early": true
+  },
+  "fold_3": {
+    "fit_streams": [
+      "fold3-train_00",
+      "fold3-train_01",
+      "fold3-train_02",
+      "fold3-train_03",
+      "fold3-train_04",
+      "fold3-train_05",
+      "fold3-train_06",
+      "fold3-train_07",
+      "fold3-train_08"
+    ],
+    "stop_streams": [
+      "fold3-train_09",
+      "fold3-train_10"
+    ],
+    "pos_weight": 35.62442396313364,
+    "best_checkpoint": "best-epoch=15.ckpt",
+    "best_val_ap": 0.7407652139663696,
+    "epochs_run": 24,
+    "stopped_early": true
+  },
+  "fold_4": {
+    "fit_streams": [
+      "fold4-train_00",
+      "fold4-train_01",
+      "fold4-train_02",
+      "fold4-train_03",
+      "fold4-train_04",
+      "fold4-train_05",
+      "fold4-train_06",
+      "fold4-train_07",
+      "fold4-train_08"
+    ],
+    "stop_streams": [
+      "fold4-train_09",
+      "fold4-train_10"
+    ],
+    "pos_weight": 32.336159389571854,
+    "best_checkpoint": "best-epoch=19.ckpt",
+    "best_val_ap": 0.7775173187255859,
+    "epochs_run": 28,
+    "stopped_early": true
+  },
+  "fold_5": {
+    "fit_streams": [
+      "fold5-train_00",
+      "fold5-train_01",
+      "fold5-train_02",
+      "fold5-train_03",
+      "fold5-train_04",
+      "fold5-train_05",
+      "fold5-train_06",
+      "fold5-train_07",
+      "fold5-train_08"
+    ],
+    "stop_streams": [
+      "fold5-train_09",
+      "fold5-train_10"
+    ],
+    "pos_weight": 30.315372424722664,
+    "best_checkpoint": "best-epoch=25.ckpt",
+    "best_val_ap": 0.7711951732635498,
+    "epochs_run": 34,
+    "stopped_early": true
+  },
+  "final": {
+    "fit_streams": [
+      "train_00",
+      "train_01",
+      "train_02",
+      "train_03",
+      "train_04",
+      "train_05",
+      "train_06",
+      "train_07",
+      "train_08",
+      "train_09",
+      "train_10"
+    ],
+    "stop_streams": [
+      "train_11",
+      "train_12"
+    ],
+    "pos_weight": 33.97326589595376,
+    "best_checkpoint": "best-epoch=19.ckpt",
+    "best_val_ap": 0.810288667678833,
+    "epochs_run": 28,
+    "stopped_early": true
+  }
+}

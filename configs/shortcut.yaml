@@ -1,0 +1,15 @@
+# Join-only reference detector (scripts/shortcut_baseline.py): segment joins / scene
+# changes only, no fall model. The paper reports the oracle variant (true join times).
+exp_name: shortcut_v1
+seed: 0                  # no randomness; recorded for bookkeeping
+raw_root: data/raw
+folds_dir: data/processed/folds
+results_root: results
+variants: [oracle, scene]
+shortcut:
+  win_s: 1.0
+  gap_s: 0.12
+  peak_min: 0.05
+  min_sep_s: 2.0
+  max_lag_s: 10.0
+  n_thresholds: 25

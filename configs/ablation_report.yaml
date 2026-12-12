@@ -1,0 +1,47 @@
+# Reviewer ablation report (scripts/ablation_report.py): one table for the submitted runs, the
+# ablations (interpolation off, motion context off), the LightGBM-defaults run and the
+# repeat-rate-only detector. Each ablated row is compared with the submitted row of the same
+# family by the paper's fold bootstrap (per-fold seed means, 10,000 resamples of the six folds).
+# The post-processing line answers Reviewer 2, requirement 4, from the submitted ensemble.
+# GPU training of the LSTM is not deterministic (a rerun of the submitted LSTM, seed 0, scored
+# CV 0.785 vs 0.812), so the rerun of the submitted LSTM (seeds 0-2) and the ensemble built from
+# it are extra references: they measure the rerun noise, and the ablations whose LSTM members
+# were trained afresh are compared with them as well.
+results_root: results
+out_dir: results/ablation
+n_boot: 10000
+boot_seed: 0
+postprocessing_on_val: ens_all6_c10_a
+
+rows:
+  - {label: Ensemble (submitted), exp: ens_all6_c10_a, seeds: [0]}
+  - {label: "Ensemble, no interpolation", exp: ens_abl_nofill_c10_a, seeds: [0]}
+  - {label: "Ensemble, no motion context", exp: ens_abl_nomctx_c10_a, seeds: [0]}
+  - {label: "Ensemble, LightGBM defaults", exp: ens_abl_lgbm_defaults_c10_a, seeds: [0]}
+  - {label: "Ensemble, rerun of the submitted LSTM", exp: ens_repro_c10_a, seeds: [0]}
+  - {label: LightGBM (submitted), exp: mctx_c10_a, seeds: [0, 1, 2]}
+  - {label: "LightGBM, no interpolation", exp: abl_nofill_mctx_c10_a, seeds: [0, 1, 2]}
+  - {label: "LightGBM, no motion context", exp: abl_nomctx_c10_a, seeds: [0, 1, 2]}
+  - {label: "LightGBM, library defaults", exp: abl_lgbm_defaults_mctx_c10_a, seeds: [0, 1, 2]}
+  - {label: BiLSTM (submitted), exp: lstm_mctx_c10_a, seeds: [0, 1, 2]}
+  - {label: "BiLSTM, rerun of the submitted config", exp: repro_lstm_mctx_c10_a, seeds: [0, 1, 2]}
+  - {label: "BiLSTM, no interpolation", exp: abl_nofill_lstm_mctx_c10_a, seeds: [0, 1, 2]}
+  - {label: "BiLSTM, no motion context", exp: abl_nomctx_lstm_c10_a, seeds: [0, 1, 2]}
+  - {label: Repeat rate only (LightGBM), exp: abl_repeat_only_a, seeds: [0, 1, 2]}
+
+comparisons:               # each ablated row vs the submitted row of its family
+  - {exp: ens_abl_nofill_c10_a, reference: ens_all6_c10_a}
+  - {exp: ens_abl_nomctx_c10_a, reference: ens_all6_c10_a}
+  - {exp: ens_abl_lgbm_defaults_c10_a, reference: ens_all6_c10_a}
+  - {exp: abl_nofill_mctx_c10_a, reference: mctx_c10_a}
+  - {exp: abl_nomctx_c10_a, reference: mctx_c10_a}
+  - {exp: abl_lgbm_defaults_mctx_c10_a, reference: mctx_c10_a}
+  - {exp: abl_nofill_lstm_mctx_c10_a, reference: lstm_mctx_c10_a}
+  - {exp: abl_nomctx_lstm_c10_a, reference: lstm_mctx_c10_a}
+  # Rerun noise, and the LSTM-trained ablations against the same-environment references
+  - {exp: ens_repro_c10_a, reference: ens_all6_c10_a}
+  - {exp: ens_abl_nofill_c10_a, reference: ens_repro_c10_a}
+  - {exp: ens_abl_nomctx_c10_a, reference: ens_repro_c10_a}
+  - {exp: repro_lstm_mctx_c10_a, reference: lstm_mctx_c10_a}
+  - {exp: abl_nofill_lstm_mctx_c10_a, reference: repro_lstm_mctx_c10_a}
+  - {exp: abl_nomctx_lstm_c10_a, reference: repro_lstm_mctx_c10_a}

@@ -1,0 +1,5 @@
+# Reproduction check for the reviewer ablations: the submitted feature LSTM (lstm_mctx_c10_a)
+# unchanged, under a new name, so a fresh run can be compared with the frozen one. A difference
+# means code drift since the submission, which would mix into the ablation differences. Seed 0.
+extends: lstm_mctx_c10_a.yaml
+exp_name: repro_lstm_mctx_c10_a

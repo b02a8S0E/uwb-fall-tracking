@@ -1,0 +1,25 @@
+{
+  "run": "mctx_c10_a_s1",
+  "split": "test",
+  "git_commit": "1db2f2d2cac0eaf55452cb1f8e9a379672d3518c",
+  "created": "2026-11-02T10:16:30+00:00",
+  "params": {
+    "smooth_s": 0.4,
+    "t_high": 0.8,
+    "t_low": 0.4,
+    "min_duration_s": 1.0,
+    "merge_gap_s": 0.0,
+    "peak_ratio": 0.0,
+    "start_offset_s": 0.0,
+    "end_offset_s": 0.0
+  },
+  "streams_hours": 2.066588888888889,
+  "predictions_per_stream": {
+    "test_00": 21,
+    "test_01": 19,
+    "test_02": 26,
+    "test_03": 24,
+    "test_04": 10
+  },
+  "validated_rows": 100
+}

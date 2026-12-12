@@ -1,0 +1,7 @@
+# Ablation for the reviewers (Reviewer 1, second bullet; Reviewer 3, point 2): the submitted
+# feature LSTM (lstm_mctx_c10_a) without the motion-context features. Everything else,
+# including the 10 s background and the network, is unchanged. Seeds 0-2.
+extends: lstm_mctx_c10_a.yaml
+exp_name: abl_nomctx_lstm_c10_a
+features:
+  motion_context_s: []

@@ -1,0 +1,15 @@
+# Reviewer 2, revision requirement 4 (effect of choosing configurations on validation): the
+# submitted LightGBM run (mctx_c10_a) with the LightGBM library defaults for every argument that
+# was tuned by hand on the validation streams. class_weight stays balanced, as at the start of
+# the tuning. Features and post-processing are unchanged. Seeds 0-2.
+extends: mctx_c10_a.yaml
+exp_name: abl_lgbm_defaults_mctx_c10_a
+lgbm:
+  n_estimators: 100
+  learning_rate: 0.1
+  num_leaves: 31
+  min_child_samples: 20
+  colsample_bytree: 1.0
+  subsample: 1.0
+  subsample_freq: 0
+  reg_lambda: 0.0

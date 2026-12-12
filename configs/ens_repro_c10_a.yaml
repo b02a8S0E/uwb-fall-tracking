@@ -1,0 +1,17 @@
+# Same-environment reference for the reviewer ablations: the submitted six-curve ensemble
+# (ens_all6_c10_a) rebuilt from the rerun of the submitted feature LSTM (repro_lstm_mctx_c10_a,
+# seeds 0-2) and the submitted LightGBM members (mctx_c10_a, seeds 0-2; LightGBM reruns are
+# identical). GPU training of the LSTM is not deterministic, so ablation ensembles whose LSTM
+# members were trained afresh are also compared with this ensemble.
+exp_name: ens_repro_c10_a
+members:
+  - {run: repro_lstm_mctx_c10_a, seeds: [0, 1, 2], weight: 0.5}
+  - {run: mctx_c10_a, seeds: [0, 1, 2], weight: 0.5}
+seed: 0
+results_root: results
+postprocess_grid:          # same grid as ens_all6_c10_a and both members (baseline_a)
+  smooth_s: [0.0, 0.4, 0.8]
+  t_high: [0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+  low_ratio: [0.5, 0.75, 1.0]
+  min_duration_s: [0.2, 0.6, 1.0]
+  merge_gap_s: [0.0, 0.6]
