@@ -1,5 +1,7 @@
 # ABC 2027 UWB fall detection: test submission
 
+Contact: bjoern.friedrich@uni-oldenburg.de
+
 ## The submitted file
 
 **`submission/test_predictions.csv`**: 99 predicted falls on the five test streams

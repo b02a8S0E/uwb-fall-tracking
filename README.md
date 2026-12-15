@@ -1,5 +1,12 @@
 # ABC 2027 UWB fall detection: submitted pipeline and paper analyses
 
+Code of team Dopplergänger (Björn Friedrich and Andreas Hein, Carl von Ossietzky University
+Oldenburg, Germany) for the 9th ABC Challenge and for the paper *Not Just Whether, but When:
+Localising Falls in Continuous UWB Radar Streams of the 9th ABC Challenge* (International
+Journal of Activity and Behavior Computing, to appear).
+
+Contact: bjoern.friedrich@uni-oldenburg.de
+
 Fall detection with start and end times in continuous UWB radar streams (three Novelda XeThru
 X4M200 radars, 184 complex range bins each, 50 Hz).
 
@@ -265,3 +272,11 @@ uv run pytest tests          # unit and integration tests (integration tests nee
 | `configs/shortcut.yaml` | join-only reference detector |
 | `src/uwbfall/` | the pipeline (`io`, `preprocess`, `features`, `baseline_a`, `seq_a`, `models/seq_net`, `ensemble`, `postprocess`, `predict`, `evaluate`, `folds`, `synth`) and the analyses (`compare`, `ablation`, `shortcut`, `joincue`) |
 | `scripts/` | `prepare_folds.py`, `train.py`, `predict_test.py`, `ensemble_curves.py`; analyses: `ablation_report.py`, `shortcut_baseline.py`, `join_cue_report.py` |
+
+## Citation
+
+If you use this code, please cite the paper:
+
+Björn Friedrich and Andreas Hein. Not Just Whether, but When: Localising Falls in Continuous
+UWB Radar Streams of the 9th ABC Challenge. International Journal of Activity and Behavior
+Computing, to appear.
